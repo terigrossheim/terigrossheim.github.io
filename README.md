@@ -1,3 +1,4 @@
-# Teri Grossheim | IT/Solution Architect/Music Tech 
+# Teri Grossheim
+# IT + Solution Architect + Music Tech 
 # new website in progress
 
