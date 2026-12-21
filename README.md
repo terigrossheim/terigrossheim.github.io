@@ -1,3 +1,3 @@
 # Teri Grossheim
-# IT + Solution Architecture + Music Tech 
+# IT + Solution Architecture + Music Tech
 
