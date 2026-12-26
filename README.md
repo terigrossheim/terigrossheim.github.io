@@ -1,5 +1,7 @@
 # Teri Grossheim
 
+**Currently on the job market (if this message is present)**
+
 # IT + Solution Architecture + Music Tech
 
 # About
