@@ -10,6 +10,7 @@ I’ve been active in the Association for Computing Machinery (ACM) and in recen
 
 During my career I have won several corporate, industry, and academic awards:
 - Diamond Award, Booz Allen Hamilton
+- Peer Award (Media Arts Faculty), The Illinois Institute of Art - Chicago
 - CHEERS Award, CDW
 - Staff Quality Award, DePaul University
 - Chancellor's Scholar Award, Indiana University Bloomington
