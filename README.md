@@ -14,5 +14,3 @@ During my career I have won several corporate, industry, and academic awards:
 - CHEERS Award, CDW
 - Staff Quality Award, DePaul University
 - Chancellor's Scholar Award, Indiana University Bloomington
-
-
