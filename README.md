@@ -1,5 +1,6 @@
 # Teri Grossheim
 **IT + Data/AI + Solution Architecture + Music Tech**
+
 **Currently on the job market (if this message is present)**
 
 # About
