@@ -10,7 +10,7 @@ I am a leader in the Fortune 500/1000, public sector, consulting, higher educati
 I’ve been active in the Association for Computing Machinery (ACM) and in recent years, been part of the Audio Engineering Society (AES). With the AES, I’ve served on a variety of international & domestic committees (see Volunteer section).
 
 During my career I have won several corporate, industry, and academic awards:
-- Diamond Award, Booz Allen Hamilton
+- Diamond Award (Cybersecurity), Booz Allen Hamilton
 - Peer Award (Media Arts Faculty), The Illinois Institute of Art - Chicago
 - CHEERS Award, CDW
 - Staff Quality Award, DePaul University
